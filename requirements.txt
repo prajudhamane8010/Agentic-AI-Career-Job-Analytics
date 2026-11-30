@@ -1,0 +1,15 @@
+
+streamlit
+langchain
+langchain-community
+langchain-ollama
+langchain-chroma
+chromadb
+pypdf
+sentence-transformers
+scikit-learn
+pandas
+numpy
+plotly
+duckduckgo-search
+python-dotenv
